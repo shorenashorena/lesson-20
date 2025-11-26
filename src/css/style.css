@@ -27,10 +27,13 @@ body{
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  color: rgb(172, 12, 12);
-  font-size: 28px;
+  color: rgb(64, 164, 219);
+  font-size: 36px;
   font-weight: bold;
+  background: black;
+  padding: 5px 15px;
   text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+  white-space: nowrap;
 }
 
 .slider-wrapper{
