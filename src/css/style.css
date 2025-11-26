@@ -9,7 +9,12 @@ body{
   background: #f0f0f0;
 }
 
-
+.clock-wrapper{
+  position: relative;
+  width: 400px; 
+  height: 400px; 
+  margin: 50px auto;
+}
 .clock-img{
   max-width: 100%;
   color-interpolation-filters: auto;
